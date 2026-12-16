@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M Fahril Luthfi portfolio</title>
+<meta name="claude:search" content="Website portfolio pribadi bertema gelap elegan dengan cahaya hijau-teal untuk mahasiswa yang mengejar karier Data Analyst. Berisi kartu identitas data dengan grafik mini, proyek analisis data dengan temuan dan dashboard, alur kerja, perjalanan karier, keahlian, sertifikat terverifikasi, dan kontak. Mirip personal website developer atau CV online premium.">
+<meta name="description" content="Portfolio M Fahril Luthfi, mahasiswa Sistem Informasi dan aspiring Data Analyst.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#110c09;--s1:#19120e;--s2:#211813;--line:rgba(255,255,255,.08);--line2:rgba(212,163,115,.28);--ink:#f4ece4;--mut:#a8968a;--t:#d4a373;--t2:#a47864;--glow:rgba(212,163,115,.16)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Inter Tight",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(60vw 50vh at 75% -10%,rgba(212,163,115,.13),transparent 70%),radial-gradient(50vw 40vh at -10% 40%,rgba(164,120,100,.07),transparent 70%);z-index:-1}
+a{color:inherit}img{max-width:100%;display:block}
+h1,h2,h3{margin:0;font-weight:700;letter-spacing:-.025em;line-height:1.05}
+em.s{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;color:var(--t);letter-spacing:0}
+.band{padding-block:clamp(56px,8vw,120px);padding-inline:max(5vw,18px)}
+.wrap{max-width:1200px;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;font-size:15.5px;text-decoration:none;border:1px solid var(--line);background:rgba(255,255,255,.03);color:var(--ink);cursor:pointer;font-family:inherit;transition:border-color .2s,background .2s,transform .2s}
+.btn:hover{border-color:var(--line2);background:rgba(212,163,115,.06)}
+.btn.p{background:var(--t);border-color:var(--t);color:#1f140c;box-shadow:0 8px 30px -8px rgba(212,163,115,.55)}
+.btn.p:hover{background:#e9c39b;transform:translateY(-1px)}
+.btn svg{width:16px;height:16px}
+:focus-visible{outline:2px solid var(--t);outline-offset:3px}
+.sh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px 40px;margin-bottom:clamp(32px,5vw,56px)}
+.sh h2{font-size:clamp(36px,5vw,56px)}
+.sh p{margin:0;max-width:44ch;color:var(--mut)}
+.k{font-size:14px;color:var(--t);font-weight:600;margin:0 0 14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:10;padding:12px max(5vw,18px);background:rgba(17,12,9,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;white-space:nowrap}
+.logo i{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--s2);border:1px solid var(--line2);font-style:normal;color:var(--t);font-size:13px;font-weight:800}
+.logo span b{color:var(--t);font-weight:700}
+.menu{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.menu::-webkit-scrollbar{display:none}
+.menu a{flex:none;text-decoration:none;font-size:14.5px;font-weight:500;color:var(--mut);padding:9px 14px;border-radius:999px;transition:color .2s,background .2s}
+.menu a:hover{color:var(--ink)}
+.menu a.on{color:var(--ink);background:rgba(212,163,115,.12);box-shadow:inset 0 0 0 1px var(--line2)}
+nav .btn{min-height:40px;padding:0 16px;font-size:14px}
+@media(max-width:900px){nav .btn{display:none}}
+@media(max-width:640px){.logo span{display:none}}
+</style>
+<nav><div class="wrap">
+  <a class="logo" href="#top"><i>MF</i><span>Fahril<b>Luthfi</b></span></a>
+  <div class="menu" id="menu"><a href="#top">Beranda</a><a href="#tentang">Tentang</a><a href="#proyek">Proyek</a><a href="#perjalanan">Perjalanan</a><a href="#keahlian">Keahlian</a><a href="#sertifikat">Sertifikat</a><a href="#kontak">Kontak</a></div>
+  <a class="btn" id="navcv" href="#kontak">Hubungi saya</a>
+</div></nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(36px,6vw,80px);align-items:center;min-height:min(78vh,760px)}
+.hello{display:inline-flex;align-items:center;gap:10px;font-size:14px;color:var(--mut);margin-bottom:22px}
+.hello::before{content:"";width:28px;height:1px;background:var(--t)}
+.name{font-size:clamp(60px,10.5vw,140px);font-weight:800;line-height:.9;letter-spacing:-.045em;text-transform:uppercase}
+.name span{display:block}
+.name .o{color:transparent;-webkit-text-stroke:1.5px rgba(244,236,228,.55)}
+.role{font-size:clamp(19px,2.2vw,24px);margin:28px 0 12px;font-weight:500}
+.role b{color:var(--t);font-weight:600}
+.role b::after{content:"";display:inline-block;width:2px;height:1em;background:var(--t);margin-left:3px;vertical-align:-3px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.lead{color:var(--mut);max-width:52ch;margin:0 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.stat{display:inline-flex;align-items:center;gap:10px;font-size:14px;color:var(--mut);margin-top:30px}
+.stat i{width:8px;height:8px;border-radius:50%;background:var(--t);box-shadow:0 0 0 0 rgba(212,163,115,.6);animation:pu 2.2s infinite}
+@keyframes pu{70%{box-shadow:0 0 0 10px rgba(212,163,115,0)}100%{box-shadow:0 0 0 0 rgba(212,163,115,0)}}
+.stage{position:relative;display:grid;place-items:center;perspective:1200px;padding:20px 0}
+.stage::before{content:"";position:absolute;width:80%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,var(--glow),transparent 65%);filter:blur(10px)}
+.idc{position:relative;width:min(360px,100%);border-radius:22px;background:linear-gradient(160deg,#2a1e17,#140e0b 60%);border:1px solid var(--line2);box-shadow:0 40px 80px -30px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.03) inset,0 0 60px -20px rgba(212,163,115,.35);padding:22px;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.8,.2,1);animation:fl 7s ease-in-out infinite}
+@keyframes fl{50%{translate:0 -10px}}
+.idc .top{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;color:var(--mut)}
+.idc .top b{color:var(--t);font-weight:600}
+.slot{width:34px;height:8px;border-radius:9px;background:#0c0806;border:1px solid var(--line)}
+.who{display:flex;align-items:center;gap:16px;margin:22px 0 18px}
+.av{width:96px;height:96px;border-radius:50%;flex:none;display:grid;place-items:center;font-size:26px;font-weight:800;color:var(--t);background:radial-gradient(circle at 30% 25%,#3a2a20,#16100c);border:1px solid var(--line2);box-shadow:0 0 0 5px rgba(212,163,115,.06);overflow:hidden}
+.av img{width:100%;height:100%;object-fit:cover}
+.who h3{font-size:22px;letter-spacing:-.02em}
+.who p{margin:4px 0 0;font-size:13.5px;color:var(--mut);line-height:1.4}
+.spark{border-radius:14px;background:rgba(0,0,0,.28);border:1px solid var(--line);padding:14px 14px 10px}
+.spark .h{display:flex;justify-content:space-between;align-items:baseline;font-size:12.5px;color:var(--mut)}
+.spark .h b{font-size:20px;color:var(--ink);font-weight:700}
+.spark svg{width:100%;height:84px;display:block;margin-top:6px}
+.idc .ft{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-top:18px;font-size:12px;color:var(--mut)}
+.bc{display:flex;gap:2px;height:30px;align-items:stretch}
+.bc i{background:rgba(244,236,228,.6);border-radius:1px}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr);min-height:0}.stage{justify-items:start;padding:0}.stage::before{left:-10%}.idc{width:min(340px,100%)}}
+</style>
+<header class="band" id="top" style="padding-top:clamp(40px,6vw,72px)"><div class="wrap hero">
+  <div>
+    <div class="hello">Halo, saya</div>
+    <h1 class="name" id="nm"><span>Fahril</span><span class="o">Luthfi</span></h1>
+    <p class="role">Seorang <b id="rl">Aspiring Data Analyst</b></p>
+    <p class="lead" id="ld"></p>
+    <div class="cta"><a class="btn p" href="#proyek">Lihat proyek <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a class="btn" id="hl" href="#" target="_blank" rel="noopener">LinkedIn</a><a class="btn" id="hg" href="#" target="_blank" rel="noopener">GitHub</a></div>
+    <div class="stat"><i></i><span id="st"></span></div>
+  </div>
+  <div class="stage">
+    <div class="idc" id="idc">
+      <div class="top"><span><b>DATA</b> ANALYST · 2026</span><span class="slot"></span><span>SI · UIN SUSKA</span></div>
+      <div class="who"><div class="av" id="av">MF</div><div><h3 id="cn"></h3><p id="cu"></p></div></div>
+      <div class="spark"><div class="h"><span>Pesanan bulanan, proyek e-commerce</span><b>+139,9%</b></div><svg id="sp" aria-label="Grafik pesanan bulanan Jan 2017 sampai Agu 2018, puncak 7.289 pada Nov 2017"></svg></div>
+      <div class="ft"><span id="cg"></span><div class="bc" id="bc"></div></div>
+    </div>
+  </div>
+</div></header>
+
+<style>
+.nums{padding-block:0}
+.nums .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);border-radius:22px;background:linear-gradient(180deg,rgba(255,255,255,.025),rgba(255,255,255,.005))}
+.nums div div{padding:clamp(20px,3vw,32px);border-left:1px solid var(--line)}
+.nums div div:first-child{border-left:0}
+.nums b{display:block;font-size:clamp(34px,4.4vw,52px);font-weight:700;letter-spacing:-.03em;line-height:1}
+.nums span{display:block;font-size:14px;color:var(--mut);margin-top:10px;max-width:24ch}
+@media(max-width:820px){.nums .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.nums div div:nth-child(3){border-left:0}.nums div div:nth-child(n+3){border-top:1px solid var(--line)}}
+</style>
+<section class="band nums" aria-label="Ringkasan"><div class="wrap" id="nums"></div></section>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:start}
+.about p.t{font-size:clamp(17px,1.6vw,19px);color:#ddd0c4;margin:0 0 18px;max-width:60ch}
+.chk{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 22px}
+.chk li{display:flex;gap:10px;font-size:15px;color:var(--mut)}
+.chk li::before{content:"";flex:none;width:18px;height:18px;margin-top:3px;border-radius:50%;background:rgba(212,163,115,.12) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='%23d4a373' stroke-width='2'/%3E%3C/svg%3E") center/12px no-repeat}
+.side{display:grid;gap:26px;justify-items:center}
+.ph{position:relative;width:min(260px,70vw);aspect-ratio:1;border-radius:50%;padding:12px}
+.ph::before{content:"";position:absolute;inset:0;border-radius:50%;border:1px dashed var(--line2);animation:sp 40s linear infinite}
+.ph::after{content:"";position:absolute;inset:-30px;border-radius:50%;background:radial-gradient(circle,var(--glow),transparent 65%);z-index:-1}
+@keyframes sp{to{rotate:360deg}}
+.ph img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 20%;border:1px solid var(--line2);box-shadow:0 30px 60px -25px rgba(0,0,0,.8)}
+.side .facts{width:100%}
+.facts{border:1px solid var(--line);border-radius:22px;background:var(--s1);padding:8px 24px}
+.facts div{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.facts div:last-child{border:0}
+.facts dt{color:var(--mut);font-size:14.5px}
+.facts dd{margin:0;text-align:right;font-weight:600}
+@media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}.chk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="tentang"><div class="wrap">
+  <div class="sh"><h2>Tentang <em class="s">saya</em></h2><p>Mahasiswa Sistem Informasi yang fokus pada analisis data.</p></div>
+  <div class="about">
+    <div><div id="ab"></div><ul class="chk" id="fk"></ul></div>
+    <div class="side"><div class="ph" id="ph" hidden></div><dl class="facts" id="fc"></dl></div>
+  </div>
+</div></section>
+
+<style>
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:0;border:1px solid var(--line);border-radius:26px;overflow:hidden;background:var(--s1);margin-bottom:22px}
+.feat .tx{padding:clamp(24px,4vw,48px)}
+.feat h3{font-size:clamp(28px,3.2vw,40px)}
+.feat .im{position:relative;background:#0e1117;border-left:1px solid var(--line);overflow:hidden;min-height:320px}
+.feat .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top left}
+.feat .im::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(25,18,14,.55),transparent 30%)}
+.badge{position:absolute;top:16px;right:16px;z-index:1;font-size:12.5px;font-weight:600;padding:6px 12px;border-radius:999px;background:rgba(17,12,9,.8);border:1px solid var(--line2);color:var(--t)}
+.big{display:flex;flex-wrap:wrap;gap:20px 34px;margin:24px 0}
+.big b{display:block;font-size:clamp(28px,3vw,38px);font-weight:700;letter-spacing:-.03em;line-height:1;color:var(--ink)}
+.big span{display:block;font-size:13.5px;color:var(--mut);margin-top:6px;max-width:20ch}
+.desc{color:var(--mut);margin:0 0 18px;max-width:60ch}
+.chips{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 24px;padding:0}
+.chips li{font-size:13px;font-weight:500;padding:5px 11px;border-radius:999px;border:1px solid var(--line);color:#cbbcae}
+.lk{display:flex;flex-wrap:wrap;gap:10px}
+.lk .btn{min-height:44px;font-size:14.5px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:22px;background:var(--s1);overflow:hidden;transition:border-color .25s,transform .25s,box-shadow .25s}
+.card:hover{border-color:var(--line2);transform:translateY(-3px);box-shadow:0 24px 50px -30px rgba(212,163,115,.35)}
+.card .vis{height:200px;position:relative;background:#0e1117;border-bottom:1px solid var(--line);overflow:hidden}
+.card .vis img{width:100%;height:100%;object-fit:cover;object-position:top left}
+.card .vis.b{background:linear-gradient(160deg,#241a14,#150f0c);padding:20px;display:flex;flex-direction:column;justify-content:center}
+.card .bd{padding:24px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:22px;line-height:1.15}
+.card .big{margin:18px 0}
+.card .big b{font-size:26px}
+.card .lk{margin-top:auto}
+.vb h4{margin:0 0 12px;font-size:13px;font-weight:500;color:var(--mut)}
+.row{display:grid;grid-template-columns:6.8em minmax(0,1fr) 3.6em;gap:10px;align-items:center;margin:7px 0;font-size:13px;color:#cbbcae}
+.row .t{height:10px;border-radius:9px;background:rgba(255,255,255,.06);overflow:hidden}
+.row .t i{display:block;height:100%;border-radius:9px;background:rgba(244,236,228,.35)}
+.row.hi .t i{background:linear-gradient(90deg,var(--t2),var(--t));box-shadow:0 0 12px rgba(212,163,115,.5)}
+.row b{text-align:right;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.feat{grid-template-columns:minmax(0,1fr)}.feat .im{border-left:0;border-top:1px solid var(--line);order:-1;min-height:260px}}
+@media(max-width:640px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="proyek"><div class="wrap">
+  <div class="sh"><h2>Proyek <em class="s">pilihan</em></h2><p>Setiap proyek dimulai dari pertanyaan bisnis yang terukur dan berakhir dengan rekomendasi yang bisa dijalankan.</p></div>
+  <div id="pf"></div>
+  <div class="grid" id="pg"></div>
+</div></section>
+
+<style>
+#cara{background:linear-gradient(180deg,transparent,rgba(212,163,115,.035),transparent)}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;counter-reset:n}
+.steps div{position:relative;border:1px solid var(--line);border-radius:18px;padding:22px 20px;background:var(--s1)}
+.steps div::before{counter-increment:n;content:counter(n);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;margin-bottom:16px;font-size:13px;font-weight:700;color:var(--t);border:1px solid var(--line2);background:rgba(212,163,115,.07)}
+.steps b{display:block;font-size:18px;margin-bottom:6px}
+.steps p{margin:0;font-size:14.5px;color:var(--mut)}
+.story{margin-top:22px;border-radius:22px;padding:clamp(24px,4vw,40px);border:1px solid var(--line2);background:radial-gradient(80% 140% at 0% 0%,rgba(212,163,115,.12),transparent 60%),var(--s1);display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:start}
+.story q{font-family:"Instrument Serif",Georgia,serif;font-size:clamp(22px,2.6vw,30px);line-height:1.3;quotes:none}
+.story .mk{font-family:"Instrument Serif",Georgia,serif;font-size:72px;line-height:.7;color:var(--t)}
+@media(max-width:1000px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.steps{grid-template-columns:minmax(0,1fr)}.story{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="cara"><div class="wrap">
+  <div class="sh"><h2>Cara saya <em class="s">bekerja</em></h2><p>Alur yang sama di setiap proyek, supaya hasilnya bisa dipertanggungjawabkan.</p></div>
+  <div class="steps" id="cs"></div>
+  <div class="story"><span class="mk">“</span><q id="ct"></q></div>
+</div></section>
+
+<style>
+.tl{position:relative;max-width:860px;list-style:none;margin:0;padding:0 0 0 34px}
+.tl::before{content:"";position:absolute;left:8px;top:8px;bottom:8px;width:1px;background:linear-gradient(var(--t),rgba(212,163,115,.05))}
+.tl li{position:relative;padding:0 0 34px}
+.tl li::before{content:"";position:absolute;left:-31px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:2px solid var(--t)}
+.tl li:first-child::before{background:var(--t);box-shadow:0 0 14px var(--t)}
+.tl time{font-size:13.5px;color:var(--t);font-weight:600}
+.tl h3{font-size:20px;margin:4px 0 6px;letter-spacing:-.015em}
+.tl p{margin:0;color:var(--mut);max-width:62ch}
+</style>
+<section class="band" id="perjalanan"><div class="wrap">
+  <div class="sh"><h2>Perjalanan <em class="s">saya</em></h2><p>Langkah-langkah yang membentuk saya, dari yang terbaru.</p></div>
+  <ol class="tl" id="tl"></ol>
+</div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.sk div{border:1px solid var(--line);border-radius:22px;background:var(--s1);padding:26px}
+.sk h3{font-size:20px;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.sk h3::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--t);box-shadow:0 0 10px var(--t)}
+.sk ul{list-style:none;margin:0;padding:0}
+.sk li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-weight:500}
+.sk li:last-child{border:0}
+.sk li span{color:var(--mut);font-weight:400;font-size:14px;text-align:right}
+@media(max-width:900px){.sk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="keahlian"><div class="wrap">
+  <div class="sh"><h2>Keahlian <em class="s">inti</em></h2><p>Semua yang tercantum di sini dipakai langsung di proyek di atas.</p></div>
+  <div class="sk" id="sk"></div>
+</div></section>
+
+<style>
+.ce{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.ce section{border:1px solid var(--line);border-radius:22px;background:var(--s1);padding:26px}
+.ce h3{font-size:20px}
+.ce .src{font-size:13.5px;color:var(--mut);margin:4px 0 12px}
+.ce ul{list-style:none;margin:0;padding:0}
+.ce li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.ce li:last-child{border:0}
+.ce li b{font-weight:500}
+.ce li span{font-size:13.5px;color:var(--mut);white-space:nowrap}
+.ce li a{grid-column:1/-1;width:max-content;font-size:13.5px;font-weight:600;color:var(--t);text-decoration:none}
+.ce li a:hover{text-decoration:underline}
+@media(max-width:860px){.ce{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="sertifikat"><div class="wrap">
+  <div class="sh"><h2>Sertifikat &amp; <em class="s">pelatihan</em></h2><p>Sertifikat Dicoding dan IBM bisa diverifikasi langsung lewat tautan di bawah.</p></div>
+  <div class="ce" id="ce"></div>
+</div></section>
+
+<style>
+.ct{border:1px solid var(--line2);border-radius:30px;overflow:hidden;position:relative;background:radial-gradient(70% 120% at 100% 0%,rgba(212,163,115,.18),transparent 60%),radial-gradient(60% 100% at 0% 100%,rgba(164,120,100,.1),transparent 60%),var(--s1);padding:clamp(28px,5vw,64px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.ct h2{font-size:clamp(42px,6vw,76px)}
+.ct p{color:var(--mut);font-size:18px;max-width:40ch;margin:20px 0 0}
+.cl{display:grid;gap:12px}
+.cl>a,.cl>div{display:flex;align-items:center;gap:16px;padding:16px 18px;border-radius:18px;border:1px solid var(--line);background:rgba(17,12,9,.55);text-decoration:none;transition:border-color .2s,background .2s}
+.cl>a:hover{border-color:var(--line2);background:rgba(212,163,115,.06)}
+.cl i{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:rgba(212,163,115,.1);border:1px solid var(--line2);color:var(--t)}
+.cl i svg{width:20px;height:20px}
+.cl small{display:block;font-size:13px;color:var(--mut)}
+.cl strong{display:block;font-weight:600;overflow-wrap:anywhere}
+.cl .grow{flex:1}
+.cl button{flex:none;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line2);background:transparent;color:var(--t);font:600 13.5px "Inter Tight",sans-serif;cursor:pointer}
+.cl button:hover{background:rgba(212,163,115,.1)}
+footer{padding:28px max(5vw,18px) 40px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:14px;color:var(--mut);border-top:1px solid var(--line);padding-top:24px}
+@media(max-width:860px){.ct{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="kontak"><div class="wrap">
+  <div class="ct">
+    <div><p class="k">Kontak</p><h2>Mari <em class="s">bicara</em> soal data.</h2><p>Saya sedang mencari kesempatan magang sebagai Data Analyst. Pesan lewat email, LinkedIn, atau Instagram akan saya balas secepatnya.</p></div>
+    <div class="cl">
+      <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></i><span class="grow"><small>Email</small><strong><a id="em" href="#" style="text-decoration:none"></a></strong></span><button type="button" id="cp">Salin</button></div>
+      <a id="cli" href="#" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.5 8.5h-3v11h3v-11zM5 3.5a1.75 1.75 0 100 3.5 1.75 1.75 0 000-3.5zM20.5 13.2c0-3-1.6-4.9-4.2-4.9-1.4 0-2.4.7-2.8 1.4V8.5h-3v11h3v-5.6c0-1.5.6-2.6 2-2.6s1.9 1 1.9 2.6v5.6h3.1v-6.3z"/></svg></i><span class="grow"><small>LinkedIn</small><strong>M Fahril Luthfi</strong></span></a>
+      <a id="cgh" href="#" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 3 .8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5a3.9 3.9 0 011-2.7c-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 015 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7a3.9 3.9 0 011 2.7c0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10 10 0 0012 2z"/></svg></i><span class="grow"><small>GitHub</small><strong id="ghl"></strong></span></a>
+      <a id="cig" href="#" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></i><span class="grow"><small>Instagram</small><strong id="igl"></strong></span></a>
+    </div>
+  </div>
+</div></section>
+<footer><div class="wrap"><span id="fy"></span><span id="fl"></span></div></footer>
+
+<script src="content.js"></script>
+<script>
+{
+const C=window.CONTENT||{};const P=C.profil||{};
+const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const ext='target="_blank" rel="noopener"';
+const arrow='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 11l6-6M6 5h5v5"/></svg>';
+
+/* hero */
+if(P.nama){$('nm').innerHTML=`<span>${e(P.nama[0])}</span><span class="o">${e(P.nama[1])}</span>`}
+$('ld').textContent=P.ringkas||'';$('st').textContent=P.status||'';
+$('hl').href=P.linkedin;$('hg').href=P.github;
+$('cn').textContent=P.namaLengkap;$('cu').innerHTML=`${e(P.jurusan)}<br>${e(P.kampus)}`;
+$('cg').textContent='github.com/'+(P.githubLabel||'');
+if(P.foto){$('av').innerHTML=`<img src="${e(P.foto)}" alt="Foto ${e(P.namaLengkap)}">`}
+if(P.fotoPotret||P.foto){const ph=$('ph');ph.hidden=false;ph.innerHTML=`<img src="${e(P.fotoPotret||P.foto)}" alt="Foto ${e(P.namaLengkap)}">`}
+$('bc').innerHTML=[2,1,3,1,1,2,3,1,2,1,1,3,2,1,2,1,3,1].map(w=>`<i style="width:${w}px"></i>`).join('')+'';
+
+/* typing roles */
+const roles=P.peran||[];let ri=0;const rl=$('rl');
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(roles.length){rl.textContent=roles[0];
+ if(!still&&roles.length>1){const type=(t,i=0)=>{rl.textContent=t.slice(0,i);if(i<t.length)setTimeout(()=>type(t,i+1),55);else setTimeout(erase,2600)};
+  const erase=()=>{const t=rl.textContent;if(t.length){rl.textContent=t.slice(0,-1);setTimeout(erase,28)}else{ri=(ri+1)%roles.length;type(roles[ri])}};
+  setTimeout(erase,2600)}}
+
+/* sparkline */
+const sp=$('sp');const D=C.trenPesanan||[];
+const drawSpark=()=>{const w=sp.clientWidth||300,h=84,mx=Math.max(...D),p=4;
+ const pts=D.map((v,i)=>[p+i*(w-2*p)/(D.length-1),h-6-(v/mx)*(h-16)]);
+ const line=pts.map((q,i)=>(i?'L':'M')+q[0].toFixed(1)+' '+q[1].toFixed(1)).join(' ');
+ const pk=pts[D.indexOf(mx)];
+ sp.setAttribute('viewBox',`0 0 ${w} ${h}`);
+ sp.innerHTML=`<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4a373" stop-opacity=".35"/><stop offset="1" stop-color="#d4a373" stop-opacity="0"/></linearGradient></defs><path d="${line} L${pts.at(-1)[0]} ${h} L${pts[0][0]} ${h}Z" fill="url(#g)"/><path d="${line}" fill="none" stroke="#d4a373" stroke-width="2" stroke-linejoin="round"/><circle cx="${pk[0]}" cy="${pk[1]}" r="4" fill="#110c09" stroke="#e9c39b" stroke-width="2"/><text x="${Math.min(pk[0]+8,w-70)}" y="${pk[1]+4}" fill="#a8968a" font-size="11" font-family="Inter Tight,system-ui,sans-serif">Nov 2017</text>`};
+if(D.length){const sro=new ResizeObserver(drawSpark);sro.observe(sp)}
+
+/* card tilt */
+const idc=$('idc');
+if(!still&&matchMedia('(hover:hover)').matches){const stg=idc.parentElement;
+ stg.addEventListener('pointermove',ev=>{const r=idc.getBoundingClientRect();const x=(ev.clientX-r.left)/r.width-.5,y=(ev.clientY-r.top)/r.height-.5;idc.style.transform=`rotateY(${x*14}deg) rotateX(${-y*12}deg)`});
+ stg.addEventListener('pointerleave',()=>{idc.style.transform=''})}
+
+/* numbers */
+$('nums').innerHTML=(C.angka||[]).map(a=>`<div><b>${e(a.nilai)}</b><span>${e(a.label)}</span></div>`).join('');
+
+/* about */
+$('ab').innerHTML=(C.tentang||[]).map(t=>`<p class="t">${e(t)}</p>`).join('');
+$('fk').innerHTML=(C.fokus||[]).map(t=>`<li>${e(t)}</li>`).join('');
+$('fc').innerHTML=[['Jurusan',P.jurusan],['Kampus',P.kampus],['Lokasi',P.lokasi],['Fokus karier','Data Analyst'],['Status',P.status]].map(([k,v])=>`<div><dt>${e(k)}</dt><dd>${e(v)}</dd></div>`).join('');
+
+/* projects */
+const big=a=>`<div class="big">${(a||[]).map(([v,l])=>`<div><b>${e(v)}</b><span>${e(l)}</span></div>`).join('')}</div>`;
+const chips=t=>`<ul class="chips">${(t||[]).map(x=>`<li>${e(x)}</li>`).join('')}</ul>`;
+const links=p=>`<div class="lk">${p.dashboard?`<a class="btn p" href="${e(p.dashboard)}" ${ext}>Buka dashboard ${arrow}</a>`:''}${p.kode?`<a class="btn" href="${e(p.kode)}" ${ext}>Kode di GitHub</a>`:''}</div>`;
+const bars=b=>`<div class="vb"><h4>${e(b.judul)}</h4>${b.data.map(([l,v,hi])=>`<div class="row${hi?' hi':''}"><span>${e(l)}</span><div class="t"><i style="width:${Math.min(100,v/b.maks*100).toFixed(1)}%"></i></div><b>${e(String(v).replace('.',',').replace(/\B(?=(\d{3})+(?!\d))/g,'.'))}</b></div>`).join('')}</div>`;
+const PR=C.proyek||[];const F=PR.find(p=>p.unggulan);
+if(F){$('pf').innerHTML=`<article class="feat"><div class="tx"><p class="k">${e(F.kategori)} · ${e(F.skala)}</p><h3>${e(F.judul)}</h3>${big(F.angka)}<p class="desc">${e(F.ringkas)}</p>${chips(F.tools)}${links(F)}</div><div class="im"><span class="badge">Proyek unggulan</span>${F.gambar?`<img src="${e(F.gambar)}" alt="Dashboard ${e(F.kategori)}">`:''}</div></article>`}
+$('pg').innerHTML=PR.filter(p=>p!==F).map(p=>`<article class="card"><div class="vis${p.gambar?'':' b'}">${p.gambar?`<img src="${e(p.gambar)}" alt="Dashboard ${e(p.kategori)}">`:p.bars?bars(p.bars):''}</div><div class="bd"><p class="k">${e(p.kategori)} · ${e(p.skala)}</p><h3>${e(p.judul)}</h3>${big(p.angka)}<p class="desc">${e(p.ringkas)}</p>${chips(p.tools)}${links(p)}</div></article>`).join('');
+
+/* method, timeline, skills, certs */
+$('cs').innerHTML=(C.caraKerja||[]).map(([t,d])=>`<div><b>${e(t)}</b><p>${e(d)}</p></div>`).join('');
+$('ct').textContent=C.cerita||'';
+$('tl').innerHTML=(C.perjalanan||[]).map(x=>`<li><time>${e(x.waktu)}</time><h3>${e(x.judul)}</h3><p>${e(x.isi)}</p></li>`).join('');
+$('sk').innerHTML=(C.keahlian||[]).map(g=>`<div><h3>${e(g.grup)}</h3><ul>${g.item.map(([a,b])=>`<li>${e(a)}<span>${e(b)}</span></li>`).join('')}</ul></div>`).join('');
+$('ce').innerHTML=(C.sertifikat||[]).map(g=>`<section><h3>${e(g.grup)}</h3><p class="src">${e(g.sumber)}</p><ul>${g.item.map(c=>{const u=c.dicoding?'https://www.dicoding.com/certificates/'+c.dicoding:c.url;const l=c.dicoding?'Verifikasi '+c.dicoding:(c.label||'Verifikasi');return `<li><b>${e(c.nama)}</b><span>${e(c.tgl)}</span>${u?`<a href="${e(u)}" ${ext}>${e(l)} ↗</a>`:''}</li>`}).join('')}</ul></section>`).join('');
+
+/* contact */
+const em=$('em');em.textContent=P.email;em.href='mailto:'+P.email;
+$('cli').href=P.linkedin;if(P.instagram){$('cig').href=P.instagram;$('igl').textContent=P.instagramLabel||''}else{$('cig').remove()}$('cgh').href=P.github;$('ghl').textContent='github.com/'+(P.githubLabel||'');
+$('navcv').href='#kontak';
+const cp=$('cp');cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(P.email);cp.textContent='Tersalin ✓'}catch(x){cp.textContent='Salin manual'}setTimeout(()=>cp.textContent='Salin',2000)});
+$('fy').textContent=`© ${new Date().getFullYear()} ${P.namaLengkap}`;$('fl').textContent=`${P.jurusan} · ${P.kampus}`;
+
+/* active menu */
+const links2=[...document.querySelectorAll('#menu a')];
+const secs=links2.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){links2.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id));const on=document.querySelector('#menu a.on'),m=$('menu');if(on&&m.scrollWidth>m.clientWidth)m.scrollLeft=on.offsetLeft-m.clientWidth/2+on.offsetWidth/2}})},{rootMargin:'-45% 0px -50% 0px'});
+secs.forEach(s=>io.observe(s));
+}
+</script>
+</body>
+</html>
