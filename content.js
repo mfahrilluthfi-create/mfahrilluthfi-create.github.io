@@ -16,15 +16,15 @@ window.CONTENT = {
     nama: ["Fahril", "Luthfi"],
     namaLengkap: "M Fahril Luthfi",
     peran: [
-      L("Aspiring Data Analyst", "Aspiring Data Analyst"),
-      L("Mahasiswa Sistem Informasi", "Information Systems Student"),
-      L("Data Storyteller", "Data Storyteller")
+      L("Data Analytics", "Data Analytics"),
+      L("Visualisasi Data", "Data Visualization"),
+      L("Data Storytelling", "Data Storytelling")
     ],
     ringkas: L(
       "Saya mengubah data mentah menjadi jawaban yang bisa dipakai untuk mengambil keputusan. Empat studi kasus di bawah bisa dibaca dan dicoba langsung di halaman ini.",
       "I turn raw data into answers people can act on. You can read and explore the four case studies below right on this page."
     ),
-    status: L("Terbuka untuk magang Data Analyst", "Open to Data Analyst internships"),
+    status: L("Terbuka untuk peluang di bidang data", "Open to opportunities in data"),   // kosongkan "" untuk menyembunyikan
     fokus: "Data Analyst",
     jurusan: L("Sistem Informasi", "Information Systems"),
     kampus: "UIN Sultan Syarif Kasim Riau",
@@ -39,7 +39,6 @@ window.CONTENT = {
     instagram: "https://www.instagram.com/farelluth_/",
     instagramLabel: "@farelluth_",
 
-    cv: "CV-M-Fahril-Luthfi.pdf",       // ganti filenya dengan nama yang sama saat CV diperbarui
     foto: "foto.jpg",
     fotoPotret: "foto-potret.jpg"
   },
@@ -53,10 +52,10 @@ window.CONTENT = {
   ],
 
   /* ---------- PENGALAMAN KERJA ----------
-     Masih kosong, jadi bagian ini belum tampil. Begitu ada magang atau
-     kerja, hapus tanda // di contoh dan ubah isinya. Terbaru di atas. */
+     Masih kosong, jadi bagian ini belum tampil. Begitu ada isinya,
+     hapus tanda // di contoh dan ubah teksnya. Terbaru di atas. */
   pengalaman: [
-    // { posisi: L("Data Analyst Intern", "Data Analyst Intern"), tempat: "Nama perusahaan", waktu: "Jul 2027 – Des 2027",
+    // { posisi: L("Data Analyst", "Data Analyst"), tempat: "Nama perusahaan", waktu: "Jul 2027 – Des 2027",
     //   hasil: [L("Hasil kerja pertama, sebutkan angkanya.", "First result, with a number."), L("Hasil kerja kedua.", "Second result.")] },
   ],
 
@@ -453,10 +452,10 @@ window.CONTENT = {
 
   /* ---------- TENTANG ---------- */
   tentang: [
-    L("Saya mahasiswa Sistem Informasi di UIN Sultan Syarif Kasim Riau yang sedang menuju karier Data Analyst. Setiap proyek saya mulai dari pertanyaan bisnis yang terukur, dan datanya saya periksa dulu sebelum menarik kesimpulan.",
-      "I'm an Information Systems student at UIN Sultan Syarif Kasim Riau, working towards a career as a data analyst. Every project starts with a measurable business question, and I check the data before I draw a conclusion."),
-    L("Lewat Coding Camp powered by DBS Foundation 2026 saya menyelesaikan kelas Python, SQL, analisis data, dan machine learning di Dicoding. Kode, catatan, dan keterbatasan tiap proyek terbuka di GitHub.",
-      "Through Coding Camp powered by DBS Foundation 2026 I completed Dicoding classes in Python, SQL, data analysis and machine learning. The code, notes and limitations of every project are open on GitHub.")
+    L("Saya menekuni analisis data, dengan latar belakang Sistem Informasi di UIN Sultan Syarif Kasim Riau. Setiap proyek saya mulai dari pertanyaan bisnis yang terukur, dan datanya saya periksa dulu sebelum menarik kesimpulan.",
+      "I focus on data analysis, with a background in Information Systems at UIN Sultan Syarif Kasim Riau. Every project starts with a measurable business question, and I check the data before I draw a conclusion."),
+    L("Kelas Python, SQL, analisis data, dan machine learning saya selesaikan di Dicoding lewat Coding Camp powered by DBS Foundation 2026. Kode, catatan, dan keterbatasan tiap proyek terbuka di GitHub.",
+      "I completed Dicoding classes in Python, SQL, data analysis and machine learning through Coding Camp powered by DBS Foundation 2026. The code, notes and limitations of every project are open on GitHub.")
   ],
 
   /* ---------- PERJALANAN (terbaru di atas) ---------- */

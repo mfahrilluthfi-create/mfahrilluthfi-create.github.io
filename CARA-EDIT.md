@@ -14,12 +14,11 @@ Kalau website menampilkan pesan "content.js tidak terbaca", ada koma atau tanda 
 ## Yang paling sering diubah
 | Ingin | Caranya |
 |---|---|
-| Ganti CV | Upload file baru dengan nama yang sama: `CV-M-Fahril-Luthfi.pdf` |
 | Tampilkan WhatsApp | Isi `whatsapp: "62812..."` di bagian profil |
 | Tambah pengalaman kerja | Isi `pengalaman`, contohnya sudah ada. Bagian ini muncul sendiri saat terisi |
 | Tambah sertifikat | Tambah satu baris di `sertifikat` |
 | Tambah proyek | Salin satu blok `{ id: ... },` di `proyek`, ganti `id` dan isinya. Halaman studi kasusnya dibuat otomatis |
-| Sembunyikan status magang | Kosongkan: `status: ""` |
+| Ganti atau sembunyikan status di atas nama | Ubah `status`, atau kosongkan: `status: ""` |
 
 ## Jenis grafik untuk studi kasus
 `batang` (perbandingan), `kolom` (per bulan), `garis` (tren), `petak` (kelompok), `tabel`. Salin dari proyek yang sudah ada, lalu ganti angkanya.
